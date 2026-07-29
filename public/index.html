@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EasyNotes</title>
+    <meta name="description" content="A minimalist note taking application">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>EasyNotes</h1>
+        </header>
+
+        <main>
+            <section class="note-form-section">
+                <form id="note-form">
+                    <input type="hidden" id="note-id">
+                    <input type="text" id="note-title" placeholder="Note Title" required>
+                    <textarea id="note-content" placeholder="Write your note here..." required rows="4"></textarea>
+                    <div class="form-actions">
+                        <button type="submit" id="save-btn">Save Note</button>
+                        <button type="button" id="cancel-btn" class="hidden">Cancel</button>
+                    </div>
+                </form>
+            </section>
+
+            <section class="notes-container" id="notes-list">
+                <!-- Notes will be dynamically injected here -->
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

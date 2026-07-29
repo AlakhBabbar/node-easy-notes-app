@@ -1,0 +1,187 @@
+/* Minimalist Modern Black & White Theme */
+:root {
+    --bg-color: #0a0a0a;
+    --card-bg: #171717;
+    --text-main: #f5f5f5;
+    --text-muted: #a3a3a3;
+    --border-color: #262626;
+    --primary-blue: #3b82f6;
+    --primary-blue-hover: #2563eb;
+    --danger-red: #ef4444;
+    --danger-red-hover: #dc2626;
+    --transition: all 0.2s ease-in-out;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+header {
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 1rem;
+}
+
+header h1 {
+    font-weight: 600;
+    font-size: 1.5rem;
+    letter-spacing: -0.025em;
+}
+
+.note-form-section {
+    background-color: var(--card-bg);
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    margin-bottom: 2rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+input, textarea {
+    background-color: var(--bg-color);
+    border: 1px solid var(--border-color);
+    color: var(--text-main);
+    padding: 0.75rem 1rem;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: var(--transition);
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+button {
+    font-family: inherit;
+    font-weight: 500;
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: var(--transition);
+    font-size: 0.95rem;
+}
+
+#save-btn {
+    background-color: var(--primary-blue);
+    color: #fff;
+    align-self: flex-start;
+}
+
+#save-btn:hover {
+    background-color: var(--primary-blue-hover);
+}
+
+#cancel-btn {
+    background-color: transparent;
+    color: var(--text-muted);
+    border: 1px solid var(--border-color);
+    align-self: flex-start;
+}
+
+#cancel-btn:hover {
+    background-color: var(--border-color);
+    color: var(--text-main);
+}
+
+.hidden {
+    display: none !important;
+}
+
+.form-actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.notes-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.note-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    transition: var(--transition);
+}
+
+.note-card:hover {
+    border-color: #404040;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.note-card h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.note-card p {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+    flex-grow: 1;
+    white-space: pre-wrap;
+}
+
+.note-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5rem;
+    margin-top: auto;
+}
+
+.btn-edit {
+    background-color: transparent;
+    color: var(--primary-blue);
+    padding: 0.4rem 0.8rem;
+    border: 1px solid var(--primary-blue);
+    font-size: 0.8rem;
+}
+
+.btn-edit:hover {
+    background-color: var(--primary-blue);
+    color: #fff;
+}
+
+.btn-delete {
+    background-color: transparent;
+    color: var(--danger-red);
+    padding: 0.4rem 0.8rem;
+    border: 1px solid var(--danger-red);
+    font-size: 0.8rem;
+}
+
+.btn-delete:hover {
+    background-color: var(--danger-red);
+    color: #fff;
+}
